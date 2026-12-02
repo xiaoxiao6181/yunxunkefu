@@ -1,0 +1,30 @@
+[
+  {
+    "code": "zh-TW",
+    "native": "繁體中文"
+  },
+  {
+    "code": "vi",
+    "native": "Tiếng Việt"
+  },
+  {
+    "code": "ja",
+    "native": "日本語"
+  },
+  {
+    "code": "ko",
+    "native": "한국어"
+  },
+  {
+    "code": "en",
+    "native": "English"
+  },
+  {
+    "code": "th",
+    "native": "ภาษาไทย"
+  },
+  {
+    "code": "zh",
+    "native": "简体中文"
+  }
+]
